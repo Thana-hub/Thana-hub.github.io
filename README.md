@@ -1,6 +1,8 @@
 # Samra Azizli — Site 1101 Portfolio
 
 A simple, responsive portfolio built with plain HTML, CSS, and JavaScript. No frameworks, build tools, or dependencies are required.
+**Live site:** https://thana-hub.github.io/
+
 
 ## Pages
 
